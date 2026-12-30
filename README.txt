@@ -19,6 +19,7 @@ WHAT THIS PACKAGE INCLUDES
 - Permission prompts for network, application launching, and websites.
 - Restricted Windows application launcher: Notepad, Calculator, Paint, Explorer, WordPad.
 - Script editor for .ael programs.
+- Standard-library automated regression tests.
 
 HOW TO RUN A SCRIPT
 -------------------
@@ -34,6 +35,15 @@ MEMORY SET "project" "AetherDesk"
 MEMORY GET "project"
 TASK ADD SAY "Task finished"
 TASK RUN
+
+AUTOMATED TESTS
+---------------
+- On Windows, double-click Run-Tests.bat.
+- Alternatively, open a terminal in this folder and run:
+  python -m unittest discover -s tests -v
+- Tests use Python's standard-library unittest and temporary folders; they do not need a Gemini key or internet connection.
+- The suite checks variables, quoted text, persistent memory/tasks, command rejection, permission behavior, URL scheme restrictions, and AI handling through a fake/injected AI client.
+- These are automated regression tests, not proof that the application has been tested on every Windows 7 device.
 
 AI SETUP
 --------
@@ -61,13 +71,17 @@ If the app does not open, double-click Check-System.bat and share the exact outp
 If Python is not recognized, install Python 3.8 x64 and enable Add Python to PATH.
 If Tkinter import fails, rerun the Python installer and add Tcl/Tk and IDLE.
 If Gemini errors, confirm the API key/model and internet/TLS access.
+If a regression test fails, copy the complete output from Run-Tests.bat.
 
 PROJECT FILES
 -------------
 aetherdesk.py          Desktop application
- aetherlang.py         AetherLang interpreter
+aetherlang.py          AetherLang interpreter
+aetherlang_cli.py      Command-line script runner
 Run-AetherDesk.bat     Double-click desktop launcher
 Run-AetherLang.bat     Run a .ael script from command line
+Run-Tests.bat          Run automated regression tests
 Check-System.bat       Python/Tkinter diagnostic
+tests\                 Automated unittest suite
 examples\              Sample .ael scripts
 data\                  Local memory, tasks, permissions, settings
