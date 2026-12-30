@@ -3,3 +3,5 @@ AetherDesk 0.1 / AetherLang 0.2
 - Tkinter dashboard, AI chat, .ael editor, memory/task view, and settings.
 - AetherLang interpreter integrated with app, URL, local memory, task queue, and Gemini commands.
 - Standard-library-only runtime.
+- Added a standard-library unittest regression suite for language commands, persistence, permissions, URL restrictions, and injected AI responses.
+- Added Run-Tests.bat for one-step test execution on Windows.
