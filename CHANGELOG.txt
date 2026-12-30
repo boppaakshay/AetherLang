@@ -1,0 +1,5 @@
+AetherDesk 0.1 / AetherLang 0.2
+- First integrated Windows 7-targeted desktop package.
+- Tkinter dashboard, AI chat, .ael editor, memory/task view, and settings.
+- AetherLang interpreter integrated with app, URL, local memory, task queue, and Gemini commands.
+- Standard-library-only runtime.

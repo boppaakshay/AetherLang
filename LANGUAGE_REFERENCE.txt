@@ -1,0 +1,26 @@
+AETHERLANG 0.2 - QUICK LANGUAGE REFERENCE
+
+One command per line. Use # for comments. Use double quotes around text with spaces.
+
+SAY "Hello"                         Display text
+LET name "Akshay"                  Store a variable
+SAY $name                            Display a variable
+MEMORY SET "key" "value"          Save local memory
+MEMORY GET "key"                   Read local memory
+MEMORY DELETE "key"                Delete local memory
+TASK ADD SAY "message"             Add a task
+TASK LIST                            List queued tasks
+TASK RUN                             Run queued tasks
+TASK CLEAR                           Clear queued tasks
+APP OPEN notepad                     Launch an approved application
+APP OPEN calculator
+APP OPEN paint
+APP OPEN explorer
+APP OPEN wordpad
+URL OPEN "https://example.com"      Open a website
+AI ASK "Explain inertia"            Ask Gemini
+AI ASK "Explain inertia" AS reply   Save answer in a variable
+HELP                                 Show language help
+
+Safety: no shell command, arbitrary executable, eval, or exec statement exists.
+Desktop, browser, and AI operations require explicit permissions on first use.
